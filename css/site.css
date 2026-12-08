@@ -426,3 +426,16 @@ figcaption b { display: block; color: var(--ink); font-weight: 600; margin-botto
 .project-card:hover .stage.photo > img { transform: scale(1.03); }
 .cover .stage.photo { aspect-ratio: auto; }
 .cover .stage.photo > img { height: auto; }
+
+/* Case study content blocks */
+.bullets { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; max-width: 64ch; }
+.bullets li { position: relative; padding-left: 22px; font-size: 1.02rem; color: var(--ink-soft); }
+.bullets li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--p); }
+.bullets li b { color: var(--ink); font-weight: 600; }
+.iter { border-top: 1px solid var(--line); padding-top: 26px; }
+.iter h3 { font-size: 1.4rem; margin-bottom: 14px; }
+.iter > * + * { margin-top: 16px; }
+.iter .note { font-size: 1rem; color: var(--ink-soft); max-width: 64ch; }
+.learnings.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 820px) { .learnings.two { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .changes div { grid-template-columns: 1fr; gap: 6px; } }
